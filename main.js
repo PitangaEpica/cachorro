@@ -15,7 +15,7 @@ async function cachorro(){
 }
 document.getElementById("a").addEventListener('click',()=>{
 
-        if(isRunning=true){
+        if(isRunning){
             clearInterval(intervalId)
             isRunning = false;
         }
@@ -25,3 +25,4 @@ document.getElementById("a").addEventListener('click',()=>{
             
         }
 })
+
